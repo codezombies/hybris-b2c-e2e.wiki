@@ -1,7 +1,5 @@
-# hybris-b2c-e2e
-Selenium Test Template for OOTB Hybris Electronics Storefront
-
-This project extended Selenium's Page Object Model creation to make it easier to define Pages, PageTemplates and Components. Given the following page below. The header and footer are almost always reusable in other pages as well and thus we should be defining them in a page template. All the content between the header and footer can then be said to really belong to the page. 
+### Page Structure
+Given the following page below. The header and footer are almost always reusable in other pages as well and thus we should be defining them in a page template. All the content between the header and footer can then be said to really belong to the page. 
 
 ![page template](https://github.com/codezombies/hybris-b2c-e2e/blob/master/docs/images/listingpage_template.png)
 
