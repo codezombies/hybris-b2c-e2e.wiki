@@ -1,0 +1,34 @@
+Aside from `WebElement`, there are a couple of custom elements that can be used to inject in a `PageTemplate`, `Page` or a `Component`. Here are the list of custom elements available on this project and their methods.
+
+- `Button` - represents a button
+  - `click()` - clicks the button
+  - `getText()` - returns button text
+- `Checkbox` - represents a checkbox
+  - `isChecked()` - returns true if checkbox is checked
+  - `select() or click()` - selects the checkbox
+- `Image` - represents an image
+  - `getSrc()` - returns image source
+  - `getAlt()` - returns image alt text
+  - `getTitle()` - returns image title
+  - `getWidth()` - returns image width
+  - `getHeight()` - returns image height
+  - `isVisible()` - returns image visibility 
+- `InputSearch` - represents an input search box
+  - `search(text)` - types text and then presses enter
+- `Link` - represents a clickable link
+  - `getHref()` - returns the `href` property of the link element
+  - `click()` - clicks the link
+- `Select` - represents a select box, based from `org.openqa.selenium.support.ui.Select` element
+  - `isMultiple()` - returns true if select box is multiple
+  - `getOptions()` - returns all options for this select, represented by list of `WebElement`
+  - `getAllSelectedOptions()` - returns all selected options, represented by list of `WebElement`
+  - `getFirstSelectedOption()` - returns first selected option
+  - `selectByVisibleText(String text)` - select by visible text
+  - `selectByIndex(int index)` - select by option index
+  - `selectByValue(String value)` - select by value from option
+  - `deselectAll()` - deselect all selected options
+  - `deselectByValue(String value)` - delesect by value
+  - `deselectByIndex(int index)` - deselect by index
+  - `deselectByVisibleText(String text)` - deselect by visible text
+  - `getAllOptionTexts()` - return list of all options  as list of `String`  
+  - `getAllOptionValues()` - return list of all options (by value), as list of `String`
