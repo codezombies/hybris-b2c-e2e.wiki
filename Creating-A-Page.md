@@ -11,6 +11,37 @@ public class HomePage extends Page<DefaultTemplate> {
 }
 ```
 
+#### Adding page properties
+See [Find](https://github.com/codezombies/hybris-b2c-e2e/wiki/Find) section on what can be added as a property or field in a page. See below for an example of Listing page with fields defined under it.
+```java
+public class ListingPage extends Page<DefaultTemplate> {
+
+    public ListingPage(WebDriver driver) {
+        super(driver);
+    }
+
+    @Find(".pagination-bar.top select")
+    public Select sortBy;
+
+    @Find(".pagination-bar.top .pagination")
+    public Optional<Pagination> pagination;
+            
+    @Find(".product__listing.product__list .product__list--item")
+    public Supplier<List<ProductListItem>> products;
+ 
+    @Find("#product-facet")
+    public Optional<Supplier<SearchFacets>> facets;
+    
+    @Find(value = ".pagination-bar-results", transform = TransformType.LongOnly)
+    private Long totalResults;
+    
+    public long getTotalResults() {
+        return totalResults;
+    }
+    
+}
+```
+
 #### `Page` has the following methods that can be used 
 - `By $by(String selector)` - returns a `By` object using the given [selector](https://github.com/codezombies/hybris-b2c-e2e/wiki/Selectors)    
 - `WebElement $(String selector)` - returns a `WebElement` object using the given [selector](https://github.com/codezombies/hybris-b2c-e2e/wiki/Selectors) 
